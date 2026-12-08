@@ -130,7 +130,7 @@ export function MarketplaceListingInfoModal({ listing }: { listing: MarketplaceL
 
       {open ? (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4">
-          <div className="w-full max-w-3xl overflow-hidden rounded-3xl border border-zinc-800 bg-zinc-950 shadow-2xl">
+          <div className="flex max-h-[calc(100dvh-2rem)] w-full max-w-3xl flex-col overflow-hidden rounded-3xl border border-zinc-800 bg-zinc-950 shadow-2xl">
             <div className="flex items-start justify-between gap-4 border-b border-zinc-800 px-6 py-4">
               <div>
                 <p className="text-sm uppercase tracking-[0.24em] text-zinc-400">Listing details</p>
@@ -145,7 +145,7 @@ export function MarketplaceListingInfoModal({ listing }: { listing: MarketplaceL
               </button>
             </div>
 
-            <div className="space-y-6 p-6 text-sm text-zinc-200">
+            <div className="min-h-0 flex-1 space-y-6 overflow-y-auto p-6 text-sm text-zinc-200">
               <div className="grid gap-4 sm:grid-cols-2">
                 <div className="space-y-2 rounded-3xl border border-zinc-800 bg-zinc-900/80 p-4">
                   <p className="text-xs uppercase tracking-[0.24em] text-zinc-400">Price</p>
