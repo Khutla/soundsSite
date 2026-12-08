@@ -17,7 +17,7 @@ const jetMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "MkhSounds | Premium Car Audio South Africa",
+    default: "MkhSounds | Feel the Sound",
     template: "%s | MkhSounds",
   },
   description:

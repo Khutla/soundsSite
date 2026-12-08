@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { prisma } from "@/lib/prisma";
+import { ComingSoonModal } from "@/components/layout/ComingSoonModal";
 
 export const dynamic = "force-dynamic";
 
@@ -14,6 +15,7 @@ export default async function CategoriesPage() {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+      <ComingSoonModal />
       <h1 className="text-3xl font-bold tracking-tight text-white">Categories</h1>
       <p className="mt-2 max-w-2xl text-sm text-zinc-400">
         Browse by product family. Each category opens a filtered catalogue view.

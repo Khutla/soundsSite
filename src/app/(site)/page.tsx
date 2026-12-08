@@ -3,6 +3,7 @@ import Image from "next/image";
 import { prisma } from "@/lib/prisma";
 import { serializeProduct } from "@/lib/serialize";
 import { ProductCard } from "@/components/products/ProductCard";
+import { ComingSoonModal } from "@/components/layout/ComingSoonModal";
 
 export const dynamic = "force-dynamic";
 
@@ -28,6 +29,7 @@ export default async function HomePage() {
 
   return (
     <div>
+      <ComingSoonModal />
       <section className="relative overflow-hidden border-b border-zinc-800 bg-gradient-to-b from-zinc-950 via-zinc-950 to-zinc-900">
         <div className="pointer-events-none absolute inset-0 opacity-40">
           <div className="absolute -left-24 top-0 h-96 w-96 rounded-full bg-amber-500/20 blur-3xl" />

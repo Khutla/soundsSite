@@ -2,6 +2,7 @@ import Link from "next/link";
 import { prisma } from "@/lib/prisma";
 import { serializeProduct } from "@/lib/serialize";
 import { ProductCard } from "@/components/products/ProductCard";
+import { ComingSoonModal } from "@/components/layout/ComingSoonModal";
 
 export const dynamic = "force-dynamic";
 
@@ -14,6 +15,7 @@ export default async function SpecialsPage() {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+      <ComingSoonModal />
       <p className="text-xs font-semibold uppercase tracking-[0.25em] text-amber-500/90">Deals</p>
       <h1 className="mt-2 text-3xl font-bold tracking-tight text-white">Specials</h1>
       <p className="mt-2 max-w-2xl text-sm text-zinc-400">
